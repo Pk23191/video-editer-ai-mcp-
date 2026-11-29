@@ -1,0 +1,45 @@
+[submodule "ai-models/DeepFilterNet"]
+	path = ai-models/DeepFilterNet
+	url = https://github.com/Rikorose/DeepFilterNet.git
+[submodule "ai-models/Real-ESRGAN"]
+	path = ai-models/Real-ESRGAN
+	url = https://github.com/xinntao/Real-ESRGAN.git
+[submodule "ai-models/blender-mcp"]
+	path = ai-models/blender-mcp
+	url = https://github.com/ahujasid/blender-mcp.git
+[submodule "ai-models/demucs"]
+	path = ai-models/demucs
+	url = https://github.com/facebookresearch/demucs.git
+[submodule "ai-models/faster-whisper"]
+	path = ai-models/faster-whisper
+	url = https://github.com/SYSTRAN/faster-whisper.git
+[submodule "ai-models/go-video-mcp"]
+	path = ai-models/go-video-mcp
+	url = https://github.com/hurtener/go-video-mcp.git
+[submodule "ai-models/sam2"]
+	path = ai-models/sam2
+	url = https://github.com/facebookresearch/sam2.git
+[submodule "ai-models/whisperX"]
+	path = ai-models/whisperX
+	url = https://github.com/m-bain/whisperX.git
+[submodule "editing-engines/PySceneDetect"]
+	path = editing-engines/PySceneDetect
+	url = https://github.com/Breakthrough/PySceneDetect.git
+[submodule "editing-engines/auto-editor"]
+	path = editing-engines/auto-editor
+	url = https://github.com/WyattBlue/auto-editor.git
+[submodule "editing-engines/moviepy"]
+	path = editing-engines/moviepy
+	url = https://github.com/Zulko/moviepy.git
+[submodule "editing-engines/remotion"]
+	path = editing-engines/remotion
+	url = https://github.com/remotion-dev/remotion.git
+[submodule "mcp-servers/conversational-editor"]
+	path = mcp-servers/conversational-editor
+	url = https://github.com/dr-ashraf-s-MCP-LABS/video-editor-mcp.git
+[submodule "mcp-servers/mcp-video"]
+	path = mcp-servers/mcp-video
+	url = https://github.com/rhkiswani/mcp-video.git
+[submodule "mcp-servers/video-editor-mcp"]
+	path = mcp-servers/video-editor-mcp
+	url = https://github.com/PlbKin190/video-editor-mcp.git
